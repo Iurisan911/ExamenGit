@@ -1,3 +1,3 @@
-# Empresa Informática
+## Autor
 
-Proyecto web corporativo desarrollado con HTML5 y CSS3
+Proyecto realizado por un alumno de DAM
